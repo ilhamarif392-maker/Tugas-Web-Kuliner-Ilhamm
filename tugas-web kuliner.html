@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuliner Kita Semua</title>
+    <link rel="stylesheet" href="tugas-web kuliner.css">
+</head>
+<body class="body">
+    <header class="header">
+        <h1 class="h1">Kuliner Di Macam Negara - Penjelasan Makanannya</h1>
+        <p class="p">Kenali cerita,bahan utama dan fakta menarik berbagai macam makanan khas dari macam negara</p>
+    </header>
+    <main class="container">
+        <!--Filter Kategori & Pencarian-->
+        <section class="toolbar">
+            <div class="filter-group" id="filterGroup">
+                <button class="filter-btn aktif" data-kategori="Semua">Semua</button>
+                <button class="filter-btn" data-kategori="Indonesia">Indonesia</button>
+                <button class="filter-btn" data-kategori="Asia">Asia</button>
+                <button class="filter-btn" data-kategori="Barat">Barat</button>   
+            </div>
+            <div class="search-box">
+                <input type="text" id="inputCari" placeholder="Cari Makanan atau Bahan..." aria-label="Cari nama makanan atau bahan">
+            </div>
+        </section>
+        <!--Daftar Kartu Makanan-->
+        <section class="grid-makanan" id="gridMakanan"></section>
+    </main>
+    <!--Model Detail Makanan-->
+    <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true">
+        <div class="modal-box">
+            <button class="modal-tutup" id="tombolTutup" aria-label="Tutup">&times;</button>
+            <img src="" alt="" class="modal-gambar" id="modalGambar"/>
+            <div class="modal-konten">
+                <span class="badge" id="modalKategori"></span>
+            <h2 id="modalJudul"></h2>
+            <p class="modal-sub" id="modalAsal"></p>
+            <div class="modal-Bagian">
+                <h3>Penjelasan Singkat</h3>
+                <p id="modalPenjelasan"></p>
+            </div>
+            <div class="modal-Bagian">
+                <h3>Bahan Utama</h3>
+                <ul class="bahan-list" id="modalBahan"></ul>
+            </div>
+            <div class="fakta-box">
+                <strong>Fakta Menarik:</strong><span id="modalFakta"></span>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="tugas-web kuliner.js"></script>
+</body>
+</html>
